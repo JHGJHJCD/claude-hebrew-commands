@@ -1,0 +1,13 @@
+{
+  "name": "hebrew-commands",
+  "owner": {
+    "name": "JHGJHJCD"
+  },
+  "plugins": [
+    {
+      "name": "hebrew-run",
+      "source": "./mod/hebrew-run",
+      "description": "קיצור עברי של פקודה שרק המשתמש מפעיל מריץ את הפקודה המקורית"
+    }
+  ]
+}
